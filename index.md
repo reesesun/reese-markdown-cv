@@ -86,7 +86,7 @@ conditions; evaluate patients and develop individualized treatment plans.
 ### Advanced Training & Rehab - Outpatient Ortho `July - Aug 2021`
 *St. Louis, MO*
 
-- Evaluated patients ages 14–75 recovering from orthopedic surgery and sports-related injuries.
+- Evaluated patients ages 14–75 recovering from orthopedic surgery and sports-related injuries; performed movement analysis to guide individualized treatment plans.
 - Presented an in-service on rehabilitation strategies following Achilles tendon repair and return to play.
 
 <br/>
