@@ -27,7 +27,7 @@ Supported arguments:
 ### Montefiore Medical Center - Physical Therapist `Aug 2023 - Current`
 *Bronx, NY*
 
-- Inpatient/ICU: Treat approximately 10 patients per 10-hour shift, primarily covering the Cardiac Surgery, Neurosurgical, Medical, and Surgical ICUs, oncology, and other medical-surgical units.
+- **Inpatient/ICU**: Treat approximately 10 patients per 10-hour shift, primarily covering the Cardiac Surgery, Neurosurgical, Medical, and Surgical ICUs, oncology, and other medical-surgical units.
 - Critical care: Screen critically ill patients for mobility readiness and perform and progress early mobility for
 patients on mechanical ventilation, ECMO, LVADs, Impella devices, intra-aortic balloon pumps, CRRT, and high-
 flow oxygen, and those with chest tubes, lumbar drains, and external ventricular drains; recommend
@@ -36,9 +36,9 @@ therapists, respiratory therapists, and social workers.
 - Transplant: Provide rehabilitation for post-transplant patients, including heart, lung, kidney, and liver recipients.
 - Recommend discharge disposition and educate patients, families, and caregivers in
 preparation for discharge
-- Outpatient: Manage a full caseload of 16 patients with neurological and orthopedic conditions per 10-hour day.
-- Evaluate patients and develop individualized treatment plans to improve mobility, relieve pain, and restore function.
-- Supervised two physical therapy students and directed rehabilitation aides.
+- **Outpatient**: Manage a full outpatient caseload of 16 patients per 10-hour day with neurological and orthopedic
+conditions; evaluate patients and develop individualized treatment plans.
+- Supervised physical therapy students (two to date) in an inpatient setting and directed rehabilitation aides in both settings.
   
 ### UPMC Centers for Rehab Services - Rehabilitation Technician `Sep 2019 - April 2020`
 *Pittsburgh, PA* 
