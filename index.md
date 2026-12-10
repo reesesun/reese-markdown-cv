@@ -65,6 +65,7 @@ conditions; evaluate patients and develop individualized treatment plans.
 ## Clinical Experience
 
 ### Pittsburgh VA Medical Center - Inpatient Acute / Outpatient Pulmonary Mixed `Jan - March 2023`
+* Pittsburgh, PA*
 - Evaluated veterans with complex presentations, including polytrauma, post-traumatic stress disorder, and combat-related injuries; developed discharge recommendations for orthopedic, neurologic, cardiopulmonary, amputation, and oncology populations.
 - Assisted with the selection and fitting of assistive devices and orthoses to support mobility and independence.
 - Presented an in-service: Recommendation for Hospital-Based Physical Therapists Managing Patients with COVID-19.
