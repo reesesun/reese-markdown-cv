@@ -1,6 +1,6 @@
 ---
 layout: cv
-title: Yuchen “Reese" Sun
+title: Yuchen Sun
 phone: 717-254-7403
 email: yuchens0820@outlook.com
 ---
@@ -17,20 +17,10 @@ Supported arguments:
 
 {% include cv-contact.html %}
 
+## Licensure and Certifications
 
-## Education
-
-### **Northwestern University** `Fall 2020 - Spring 2023`
-
-*Chicago, IL*
-
-- Doctorate of Physical Therapy
-
-### **Pennsylvania State University** `Fall 2016 - Spring 2019`
-
-*State College, PA*
-
-- Bachelor of Science, Kinesiology
+- Licensed Doctor of Physical Therapy, State of California (2028), State of New York (2028)
+- American Heart Association Basic Life Support Healthcare Provider (BLS)
 
 ## Work Experience
 
@@ -48,8 +38,32 @@ Supported arguments:
 *Pittsburgh, PA* 
 
 - Supported therapy sessions across multiple Pittsburgh-area branches, providing clinical and clerical assistance.
+
+
+## Education
+
+### **Northwestern University** `Fall 2020 - Spring 2023`
+
+*Chicago, IL*
+
+- Doctor of Physical Therapy
+
+### **Pennsylvania State University** `Fall 2016 - Spring 2019`
+
+*State College, PA*
+
+- Bachelor of Science, Kinesiology
+
+
   
 ## Clinical Experience
+
+### Pittsburgh VA Medical Center - Inpatient Acute / Outpatient Pulmonary Mixed `Jan - March 2023`
+- Evaluated veterans with complex clinical presentations, such as polytrauma, post-traumatic stress disorder, and combat-related
+injuries. Provided discharge recommendations for a variety of diagnoses including orthopedic injuries, neurological disorders,
+cardiopulmonary conditions, amputations, and cancer.
+- Assisted in the application and fitting of assistive devices and orthotics to optimize veterans’ mobility and independence.
+- Presented an in-service: Recommendation for Hospital-Based Physical Therapists Managing Patients with COVID-19.
 
 ### Millennium Wellness Group - Outpatient Ortho `Sep - Dec 2022`
 *Chicago, IL* 
@@ -77,18 +91,6 @@ Supported arguments:
 
 <br/>
 
-## Volunteer Experience
-
-### Arfit Dog Rehab & Fitness `Jun 2022 - Aug 2022`
-*Chicago, IL*
-
--  Canine rehabilitation and social media campaign support.
-
-### Phoenix Rehabilitation and Health Services `Sep 2017 - Dec 2018`
-*State College, PA*
-
-- Assisted in overground and aquatic exercise instruction to patients with primarily orthopedic conditions. 
-
 
 ## Research Experience
 
@@ -101,12 +103,21 @@ Supported arguments:
 ### **The Biomechanics Laboratory** `PSU, 2017`
 - 3D movement modeling and athlete motion analysis in Visual3D.
 
-## Licensure and Certifications
-
-- Licensed Doctor of Physical Therapy, State of California (2028), State of New york (2028)
-- Basic Life Support Healthcare Provider (BLS)
 
 ## Skills
 
 - Language: English and Mandarin (native)
 - Systems: Epic, WebPT
+
+
+## Volunteer Experience
+
+### Arfit Dog Rehab & Fitness `Jun 2022 - Aug 2022`
+*Chicago, IL*
+
+-  Canine rehabilitation and social media campaign support.
+
+### Phoenix Rehabilitation and Health Services `Sep 2017 - Dec 2018`
+*State College, PA*
+
+- Assisted in overground and aquatic exercise instruction to patients with primarily orthopedic conditions. 
