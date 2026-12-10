@@ -35,7 +35,7 @@ mobility progression during daily interdisciplinary team rounds with physicians,
 therapists, respiratory therapists, and social workers.
 - Transplant: Provide rehabilitation for post-transplant patients, including heart, lung, kidney, and liver recipients.
 - Recommend discharge disposition and educate patients, families, and caregivers in
-preparation for discharge
+preparation for discharge.
 - **Outpatient**: Manage a full outpatient caseload of 16 patients per 10-hour day with neurological and orthopedic
 conditions; evaluate patients and develop individualized treatment plans.
 - Supervised physical therapy students (two to date) in an inpatient setting and directed rehabilitation aides in both settings.
