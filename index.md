@@ -27,7 +27,7 @@ Supported arguments:
 ### Montefiore Medical Center - Physical Therapist `Aug 2023 - Current`
 *Bronx, NY*
 
-- **Inpatient/ICU**: Treat approximately 10 patients per 10-hour shift, primarily covering the Cardiac Surgery, Neurosurgical, Medical, and Surgical ICUs, oncology, and other medical-surgical units.
+- **Inpatient**: Treat approximately 10 patients per 10-hour shift, primarily covering the Cardiac Surgery, Neurosurgical, Medical, and Surgical ICUs, oncology, medical-surgical, and general medicine units.
 - Critical care: Screen critically ill patients for mobility readiness and perform and progress early mobility for
 patients on mechanical ventilation, ECMO, LVADs, Impella devices, intra-aortic balloon pumps, CRRT, and high-
 flow oxygen, and those with chest tubes, lumbar drains, and external ventricular drains; recommend
@@ -105,7 +105,7 @@ conditions; evaluate patients and develop individualized treatment plans.
 
 ## Skills
 
-- Language: English and Mandarin (native)
+- Languages: English and Mandarin (native)
 - Systems: Epic, WebPT
 
 
