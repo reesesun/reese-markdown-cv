@@ -20,16 +20,22 @@ Supported arguments:
 ## Licensure and Certifications
 
 - Licensed Doctor of Physical Therapy, State of California (2028), State of New York (2028)
-- American Heart Association Basic Life Support Healthcare Provider (BLS)
+- American Heart Association, Basic Life Support Healthcare Provider (BLS)
 
 ## Work Experience
 
 ### Montefiore Medical Center - Physical Therapist `Aug 2023 - Current`
 *Bronx, NY*
 
-- Inpatient: Treat 10 patients per 10-hour day, primarily covering the Cardiac Surgery ICU, Neurosurgical ICU, Medical ICU, Surgical ICU, oncology, and other med-surg units. Attend daily interdisciplinary team (IDT) rounds. Consult with social workers, collaborate with occupational therapists, respiratory therapists, nurses, and doctors. 
-- ICU skills: Perform early mobility with critically ill patients, including those on mechanical ventilation, ECMO, LVADs, Impella devices, intra-aortic balloon pumps, CRRT, high-flow oxygen, chest tubes, lumbar drains, and external ventricular drains (EVDs).
-- Transplant: Work extensively with post-transplant patients, including heart, lung, kidney, and liver recipients.
+- Inpatient/ICU: Treat approximately 10 patients per 10-hour shift, primarily covering the Cardiac Surgery, Neurosurgical, Medical, and Surgical ICUs, oncology, and other medical-surgical units.
+- Critical care: Screen critically ill patients for mobility readiness and perform and progress early mobility for
+patients on mechanical ventilation, ECMO, LVADs, Impella devices, intra-aortic balloon pumps, CRRT, and high-
+flow oxygen, and those with chest tubes, lumbar drains, and external ventricular drains; recommend
+mobility progression during daily interdisciplinary team rounds with physicians, nurses, occupational
+therapists, respiratory therapists, and social workers.
+- Transplant: Provide rehabilitation for post-transplant patients, including heart, lung, kidney, and liver recipients.
+- Recommend discharge disposition and educate patients, families, and caregivers in
+preparation for discharge
 - Outpatient: Manage a full caseload of 16 patients with neurological and orthopedic conditions per 10-hour day.
 - Evaluate patients and develop individualized treatment plans to improve mobility, relieve pain, and restore function.
 - Supervised two physical therapy students and directed rehabilitation aides.
@@ -59,35 +65,28 @@ Supported arguments:
 ## Clinical Experience
 
 ### Pittsburgh VA Medical Center - Inpatient Acute / Outpatient Pulmonary Mixed `Jan - March 2023`
-- Evaluated veterans with complex clinical presentations, such as polytrauma, post-traumatic stress disorder, and combat-related
-injuries. Provided discharge recommendations for a variety of diagnoses including orthopedic injuries, neurological disorders,
-cardiopulmonary conditions, amputations, and cancer.
-- Assisted in the application and fitting of assistive devices and orthotics to optimize veterans’ mobility and independence.
+- Evaluated veterans with complex presentations, including polytrauma, post-traumatic stress disorder, and combat-related injuries; developed discharge recommendations for orthopedic, neurologic, cardiopulmonary, amputation, and oncology populations.
+- Assisted with the selection and fitting of assistive devices and orthoses to support mobility and independence.
 - Presented an in-service: Recommendation for Hospital-Based Physical Therapists Managing Patients with COVID-19.
 
 ### Millennium Wellness Group - Outpatient Ortho `Sep - Dec 2022`
 *Chicago, IL* 
 
-- Independently evaluated and treated pre- and post-operative tendon repairs and joint reconstructions. 
-- Independently assessed and treated chronic conditions including plantar fasciitis, Morton's neuroma, osteoarthritis, adhesive capsulitis, low back pain, and cervical radiculopathy.
-- Collaborated with chiropractors and massage therapists to deliver holistic treatments.
-- Utilized myofascial release, ultrasound, traction, low-level laser therapy, and kinesiotaping to address patients' specific needs.
-- Participated in community outreach initiatives with local physicians' offices and healthcare providers to promote the clinic's services and generate referrals.
+- Independently evaluated and treated patients following tendon repairs and joint reconstruction, as well as patients with plantar fasciitis, Morton’s neuroma, osteoarthritis, adhesive capsulitis, low back pain, and cervical radiculopathy.
+- Used interventions including myofascial release, ultrasound, traction, low-level laser therapy, and kinesiotaping; collaborated with chiropractors and massage therapists and participated in community outreach.
 
 ### Shirley Ryan AbilityLab - Outpatient Neuro and Pulmonary Mixed `April - June 2022`
 *Chicago, IL* 
 
-- Conducted thorough functional assessments and outcome measures to determine baseline abilities, impairments, and functional goals for patients from 15 to 92 years with stroke, traumatic brain injury, spinal cord injury, multiple sclerosis, vertigo, Parkinson's disease, and amputation.
-- Improved patients' motor control, balance, coordination, gait, strength, and overall functional independence with cutting-edge technologies, e.g., robotic-assisted devices and virtual reality systems. 
-- Provided direct patient care and independently performed evaluation and treatment of patients with pulmonary conditions. 
-- Presented an in-service: Diagnostic Criteria and Treatment of Persistent Postural Perceptual Dizziness.
+- Completed functional assessments and outcome measures for patients ages 15–92 with stroke, traumatic brain injury, spinal cord injury, multiple sclerosis, vertigo, Parkinson’s disease, and amputation.
+- Addressed motor control, balance, coordination, gait, strength, and functional independence using interventions that included robotic-assisted devices and virtual reality systems; independently evaluated and treated patients with pulmonary conditions. 
+- Presented an in-service on diagnostic criteria and treatment of persistent postural-perceptual dizziness.
 
 ### Advanced Training & Rehab - Outpatient Ortho `July - Aug 2021`
 *St. Louis, MO*
 
-- Evaluated patients from 14 to 75 years old recovering from orthopedic surgeries and sports-related injuries.
-- Conducted comprehensive movement analysis assessments to develop treatment plans. 
-- Presented an in-service: Strategies for Achilles Tendon Repair Rehabilitation and Return to Play. 
+- Evaluated patients ages 14–75 recovering from orthopedic surgery and sports-related injuries; performed movement analysis to guide individualized treatment plans.
+- Presented an in-service on rehabilitation strategies following Achilles tendon repair and return to play.
 
 <br/>
 
