@@ -121,3 +121,8 @@ conditions; evaluate patients and develop individualized treatment plans.
 *State College, PA*
 
 - Assisted in overground and aquatic exercise instruction to patients with primarily orthopedic conditions. 
+
+### UPMC Mercy `Jun – Jul 2018`
+*Pittsburgh, PA*
+
+- Observed and assisted PTs in inpatient acute rehab.
